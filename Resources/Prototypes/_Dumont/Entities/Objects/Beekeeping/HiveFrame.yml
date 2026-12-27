@@ -9,3 +9,6 @@
       sprite: _Dumont/Objects/Beekeeping/Production/HiveFrame.rsi
       layers:
         - state: HiveFrame_Clean
+    - type: Tag
+      tags:
+        - HiveFrame

@@ -1,4 +1,6 @@
 using Robust.Shared.GameStates;
+using Robust.Shared.Containers;
+using Content.Shared.Whitelist;
 using Robust.Shared.Serialization;
 using Content.Shared.Chemistry.Components;
 
@@ -28,11 +30,12 @@ public sealed partial class ApiaryComponent : Component
     [DataField]
     public List<EntityUid> Owned_bees = new();
 
-    [ViewVariables]
-    public EntityUid? Queen_bee = null;
-    [ViewVariables]
-    public Entity<SolutionComponent>? Honeycombs_solution = null;
+    [DataField]
+    public EntityWhitelist? whitelist_frames = new();
 
-    [ViewVariables]
-    public Entity<SolutionComponent>? HiveFrame_solution = null;
+    [DataField]
+    public string honeycomb_container = "honeycombs";
+
+    [DataField]
+    public string hiveframe_container = "hiveframes";
 }

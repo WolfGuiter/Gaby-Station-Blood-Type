@@ -9,7 +9,23 @@
       sprite: _Dumont/Structures/Beekeeping/Apiary.rsi
       layers:
         - state: EmptyApiary
+    - type: ContainerContainer
+      containers:
+        honeycombs: !type:Container
+        hiveframes: !type:Container
+        queen_bee_slot: !type:ContainerSlot
+    - type: ItemSlots
+      slots:
+        queen_bee_slot:
+          insertDelay: 1
+          ejectDelay: 1.5
+          whitelist:
+            tags:
+            - QueenBee
     - type: Apiary
+      whitelist_frames:
+        tags:
+          - HiveFrame
     - type: Damageable
       damageContainer: StructuralInorganic
       damageModifierSet: Wood
