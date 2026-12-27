@@ -1,0 +1,11 @@
+- type: entity
+  id: HiveFrame
+  parent: BaseItem
+  name: hive frame
+  description: A frame for a beehive.
+  suffix: Beekeeping, Production
+  components:
+    - type: Sprite
+      sprite: _Dumont/Objects/Beekeeping/Production/HiveFrame.rsi
+      layers:
+        - state: HiveFrame_Clean
