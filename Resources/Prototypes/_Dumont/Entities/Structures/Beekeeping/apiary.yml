@@ -1,0 +1,28 @@
+- type: entity
+  id: Apiary
+  parent: BaseStructure
+  name: apiary
+  description: An apiary for beekeeping.
+  suffix: Beekeeping, Housing
+  components:
+    - type: Sprite
+      sprite: _Dumont/Structures/Beekeeping/Apiary.rsi
+      layers:
+        - state: EmptyApiary
+    - type: Apiary
+    - type: Damageable
+      damageContainer: StructuralInorganic
+      damageModifierSet: Wood
+    - type: Destructible
+      thresholds:
+        - trigger:
+            !type:DamageTrigger
+            damage: 75
+          behaviors:
+            - !type:DoActsBehavior
+              acts: ["Destruction"]
+            - !type:PlaySoundBehavior
+              sound:
+                collection: WoodDestroy
+                params:
+                  volume: -6
